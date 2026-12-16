@@ -5,3 +5,61 @@
 [2026-12-06 11:40:53,132: INFO: common: created directory at:artifacts/data_ingestion]
 [2026-12-06 11:40:53,133: INFO: 1085341747: File already exists]
 [2026-12-06 11:40:53,140: INFO: 1085341747: ZIP file extracted successfully into artifacts/data_ingestion]
+[2026-12-16 15:49:03,997: INFO: common: YAML file:config\config.yaml loaded successfully]
+[2026-12-16 15:49:04,038: INFO: common: YAML file:params.yaml loaded successfully]
+[2026-12-16 15:49:04,041: INFO: common: YAML file:schema.yaml loaded successfully]
+[2026-12-16 15:49:50,750: INFO: common: YAML file:config\config.yaml loaded successfully]
+[2026-12-16 15:49:50,753: INFO: common: YAML file:params.yaml loaded successfully]
+[2026-12-16 15:49:50,755: INFO: common: YAML file:schema.yaml loaded successfully]
+[2026-12-16 15:49:50,757: INFO: common: created directory at:artifacts]
+[2026-12-16 15:49:50,759: INFO: common: created directory at:artifacts/data_ingestion]
+[2026-12-16 15:49:50,760: INFO: 2948478908: file already exists]
+[2026-12-16 16:14:03,200: INFO: common: YAML file:config\config.yaml loaded successfully]
+[2026-12-16 16:14:03,205: INFO: common: YAML file:params.yaml loaded successfully]
+[2026-12-16 16:14:03,208: INFO: common: YAML file:schema.yaml loaded successfully]
+[2026-12-16 16:14:03,209: INFO: common: created directory at:artifacts]
+[2026-12-16 16:14:24,390: INFO: common: YAML file:config\config.yaml loaded successfully]
+[2026-12-16 16:14:24,393: INFO: common: YAML file:params.yaml loaded successfully]
+[2026-12-16 16:14:24,395: INFO: common: YAML file:schema.yaml loaded successfully]
+[2026-12-16 16:14:24,397: INFO: common: created directory at:artifacts]
+[2026-12-16 16:14:24,397: INFO: common: created directory at:artifacts/data_ingestion]
+[2026-12-16 16:14:24,398: INFO: 1730430472: file already exists]
+[2026-12-16 16:14:24,401: INFO: 1730430472: zip file extracted succseddfully into artifacts/data_ingestion]
+[2026-12-16 18:37:51,255: INFO: main:  Stage Data Ingestion Stage started]
+[2026-12-16 18:37:51,277: INFO: main: Stage Data Ingestion Stage completed]
+[2026-12-16 18:38:15,085: INFO: main:  Stage Data Ingestion Stage started]
+[2026-12-16 18:38:15,087: INFO: common: YAML file:config\config.yaml loaded successfully]
+[2026-12-16 18:38:15,087: INFO: common: YAML file:params.yaml loaded successfully]
+[2026-12-16 18:38:15,088: INFO: common: YAML file:schema.yaml loaded successfully]
+[2026-12-16 18:38:15,088: INFO: common: created directory at:artifacts]
+[2026-12-16 18:38:15,088: INFO: common: created directory at:artifacts/data_ingestion]
+[2026-12-16 18:38:16,735: INFO: data_ingestion: artifacts/data_ingestion/data.zip download successfully with following info:
+Connection: close
+Content-Length: 23329
+Cache-Control: max-age=300
+Content-Security-Policy: default-src 'none'; style-src 'unsafe-inline'; sandbox
+Content-Type: application/zip
+ETag: "c69888a4ae59bc5a893392785a938ccd4937981c06ba8a9d6a21aa52b4ab5b6e"
+Strict-Transport-Security: max-age=31536000
+X-Content-Type-Options: nosniff
+X-Frame-Options: deny
+X-XSS-Protection: 1; mode=block
+X-GitHub-Request-Id: FC14:2135B6:55B29:6A00B:6B228D3F
+x-github-edge-region: centralindia
+Accept-Ranges: bytes
+Date: Wed, 16 Dec 2026 13:08:15 GMT
+Via: 1.1 varnish
+X-Served-By: cache-bom-vanm7210068-BOM
+X-Cache: MISS
+X-Cache-Hits: 0
+X-Timer: S1797426495.449002,VS0,VE332
+Vary: Authorization,Accept-Encoding
+Access-Control-Allow-Origin: *
+Cross-Origin-Resource-Policy: cross-origin
+X-Fastly-Request-ID: 2e7cae3c4dd807bd4b55b5287974b57ba19799b8
+Expires: Wed, 16 Dec 2026 13:13:15 GMT
+Source-Age: 0
+
+]
+[2026-12-16 18:38:16,847: INFO: data_ingestion: zip file extracted succseddfully into artifacts/data_ingestion]
+[2026-12-16 18:38:16,847: INFO: main: Stage Data Ingestion Stage completed]
