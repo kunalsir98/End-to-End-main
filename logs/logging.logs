@@ -1,0 +1,7 @@
+[2026-12-06 11:40:53,124: INFO: common: YAML file: config\config.yaml loaded successfully]
+[2026-12-06 11:40:53,127: INFO: common: YAML file: params.yaml loaded successfully]
+[2026-12-06 11:40:53,130: INFO: common: YAML file: schema.yaml loaded successfully]
+[2026-12-06 11:40:53,131: INFO: common: created directory at:artifacts]
+[2026-12-06 11:40:53,132: INFO: common: created directory at:artifacts/data_ingestion]
+[2026-12-06 11:40:53,133: INFO: 1085341747: File already exists]
+[2026-12-06 11:40:53,140: INFO: 1085341747: ZIP file extracted successfully into artifacts/data_ingestion]
