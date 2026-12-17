@@ -3,6 +3,7 @@ from src.datascience.config.configuration import ConfigurationManager
 from src.datascience import logger 
 from src.datascience.components.data_ingestion import DataIngestion
 
+
 STAGE_NAME='Data Ingestion Stage'
 
 class DataIngestionTraingPipeline:

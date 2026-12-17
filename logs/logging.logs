@@ -63,3 +63,144 @@ Source-Age: 0
 ]
 [2026-12-16 18:38:16,847: INFO: data_ingestion: zip file extracted succseddfully into artifacts/data_ingestion]
 [2026-12-16 18:38:16,847: INFO: main: Stage Data Ingestion Stage completed]
+[2026-12-16 18:58:08,233: INFO: utils: NumExpr defaulting to 8 threads.]
+[2026-12-16 20:07:37,414: INFO: common: YAML file:config\config.yaml loaded successfully]
+[2026-12-16 20:07:37,421: INFO: common: YAML file:params.yaml loaded successfully]
+[2026-12-16 20:07:37,424: INFO: common: YAML file:schema.yaml loaded successfully]
+[2026-12-16 20:07:37,459: INFO: common: created directory at:artifacts]
+[2026-12-16 20:07:59,903: INFO: common: YAML file:config\config.yaml loaded successfully]
+[2026-12-16 20:07:59,907: INFO: common: YAML file:params.yaml loaded successfully]
+[2026-12-16 20:07:59,910: INFO: common: YAML file:schema.yaml loaded successfully]
+[2026-12-16 20:07:59,912: INFO: common: created directory at:artifacts]
+[2026-12-16 20:08:49,757: INFO: common: YAML file:config\config.yaml loaded successfully]
+[2026-12-16 20:08:49,760: INFO: common: YAML file:params.yaml loaded successfully]
+[2026-12-16 20:08:49,762: INFO: common: YAML file:schema.yaml loaded successfully]
+[2026-12-16 20:08:49,764: INFO: common: created directory at:artifacts]
+[2026-12-16 20:09:09,339: INFO: common: YAML file:config\config.yaml loaded successfully]
+[2026-12-16 20:09:09,341: INFO: common: YAML file:params.yaml loaded successfully]
+[2026-12-16 20:09:09,344: INFO: common: YAML file:schema.yaml loaded successfully]
+[2026-12-16 20:09:09,346: INFO: common: created directory at:artifacts]
+[2026-12-16 20:11:24,622: INFO: common: YAML file:config\config.yaml loaded successfully]
+[2026-12-16 20:11:24,627: INFO: common: YAML file:params.yaml loaded successfully]
+[2026-12-16 20:11:24,632: INFO: common: YAML file:schema.yaml loaded successfully]
+[2026-12-16 20:11:24,634: INFO: common: created directory at:artifacts]
+[2026-12-16 20:13:07,109: INFO: common: YAML file:config\config.yaml loaded successfully]
+[2026-12-16 20:13:07,112: INFO: common: YAML file:params.yaml loaded successfully]
+[2026-12-16 20:13:07,115: INFO: common: YAML file:schema.yaml loaded successfully]
+[2026-12-16 20:13:07,117: INFO: common: created directory at:artifacts]
+[2026-12-16 20:13:07,118: INFO: common: created directory at:artifacts/data_validation]
+[2026-12-16 20:14:45,825: INFO: common: YAML file:config\config.yaml loaded successfully]
+[2026-12-16 20:14:45,827: INFO: common: YAML file:params.yaml loaded successfully]
+[2026-12-16 20:14:45,830: INFO: common: YAML file:schema.yaml loaded successfully]
+[2026-12-16 20:14:45,832: INFO: common: created directory at:artifacts]
+[2026-12-16 20:14:45,833: INFO: common: created directory at:artifacts/data_validation]
+[2026-12-16 20:15:42,427: INFO: common: YAML file:config\config.yaml loaded successfully]
+[2026-12-16 20:15:42,429: INFO: common: YAML file:params.yaml loaded successfully]
+[2026-12-16 20:15:42,433: INFO: common: YAML file:schema.yaml loaded successfully]
+[2026-12-16 20:15:42,435: INFO: common: created directory at:artifacts]
+[2026-12-16 20:15:42,436: INFO: common: created directory at:artifacts/data_validation]
+[2026-12-16 20:19:14,815: INFO: common: YAML file:config\config.yaml loaded successfully]
+[2026-12-16 20:19:14,818: INFO: common: YAML file:params.yaml loaded successfully]
+[2026-12-16 20:19:14,823: INFO: common: YAML file:schema.yaml loaded successfully]
+[2026-12-16 20:19:14,825: INFO: common: created directory at:artifacts]
+[2026-12-16 20:19:14,826: INFO: common: created directory at:artifacts/data_validation]
+[2026-12-16 20:26:28,872: INFO: common: YAML file:config\config.yaml loaded successfully]
+[2026-12-16 20:26:28,934: INFO: common: YAML file:params.yaml loaded successfully]
+[2026-12-16 20:26:28,938: INFO: common: YAML file:schema.yaml loaded successfully]
+[2026-12-16 20:26:28,941: INFO: common: created directory at:artifacts]
+[2026-12-16 20:26:28,941: INFO: common: created directory at:artifacts/data_validation]
+[2026-12-17 15:16:06,177: INFO: utils: NumExpr defaulting to 8 threads.]
+[2026-12-17 15:16:08,157: INFO: main:  Stage Data Ingestion Stage started]
+[2026-12-17 15:16:08,173: INFO: common: YAML file:config\config.yaml loaded successfully]
+[2026-12-17 15:16:08,186: INFO: common: YAML file:params.yaml loaded successfully]
+[2026-12-17 15:16:08,198: INFO: common: YAML file:schema.yaml loaded successfully]
+[2026-12-17 15:16:08,215: INFO: common: created directory at:artifacts]
+[2026-12-17 15:16:08,215: INFO: common: created directory at:artifacts/data_ingestion]
+[2026-12-17 15:16:10,049: INFO: data_ingestion: artifacts/data_ingestion/data.zip download successfully with following info:
+Connection: close
+Content-Length: 23329
+Cache-Control: max-age=300
+Content-Security-Policy: default-src 'none'; style-src 'unsafe-inline'; sandbox
+Content-Type: application/zip
+ETag: "c69888a4ae59bc5a893392785a938ccd4937981c06ba8a9d6a21aa52b4ab5b6e"
+Strict-Transport-Security: max-age=31536000
+X-Content-Type-Options: nosniff
+X-Frame-Options: deny
+X-XSS-Protection: 1; mode=block
+X-GitHub-Request-Id: CC92:294DEB:136B3D:18B26E:6B23AF5D
+x-github-edge-region: centralindia
+Accept-Ranges: bytes
+Date: Thu, 17 Dec 2026 09:46:08 GMT
+Via: 1.1 varnish
+X-Served-By: cache-bom-vanm7210064-BOM
+X-Cache: MISS
+X-Cache-Hits: 0
+X-Timer: S1797500768.093736,VS0,VE339
+Vary: Authorization,Accept-Encoding
+Access-Control-Allow-Origin: *
+Cross-Origin-Resource-Policy: cross-origin
+X-Fastly-Request-ID: 99b03e7a8f107512076639707bfb3d10f3338f1f
+Expires: Thu, 17 Dec 2026 09:51:08 GMT
+Source-Age: 0
+
+]
+[2026-12-17 15:16:10,145: INFO: data_ingestion: zip file extracted succseddfully into artifacts/data_ingestion]
+[2026-12-17 15:16:10,145: INFO: main: Stage Data Ingestion Stage completed]
+[2026-12-17 15:16:10,146: INFO: main: STAGE Data Validation Stage STARTED]
+[2026-12-17 15:16:10,150: INFO: common: YAML file:config\config.yaml loaded successfully]
+[2026-12-17 15:16:10,152: INFO: common: YAML file:params.yaml loaded successfully]
+[2026-12-17 15:16:10,155: INFO: common: YAML file:schema.yaml loaded successfully]
+[2026-12-17 15:16:10,156: INFO: common: created directory at:artifacts]
+[2026-12-17 15:16:10,157: ERROR: main: 'ConfigurationManager' object has no attribute 'get_data_validation_config']
+Traceback (most recent call last):
+  File "D:\End-to-End-project\main.py", line 27, in <module>
+    obj.initiate_training_pipeline()
+  File "D:\End-to-End-project\src\datascience\pipeline\data_validation.py", line 13, in initiate_training_pipeline
+    data_validation_config=config.get_data_validation_config()
+                           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'ConfigurationManager' object has no attribute 'get_data_validation_config'
+[2026-12-17 15:26:01,351: INFO: utils: NumExpr defaulting to 8 threads.]
+[2026-12-17 15:26:01,856: INFO: main:  Stage Data Ingestion Stage started]
+[2026-12-17 15:26:01,860: INFO: common: YAML file:config\config.yaml loaded successfully]
+[2026-12-17 15:26:01,862: INFO: common: YAML file:params.yaml loaded successfully]
+[2026-12-17 15:26:01,867: INFO: common: YAML file:schema.yaml loaded successfully]
+[2026-12-17 15:26:01,880: INFO: common: created directory at:artifacts]
+[2026-12-17 15:26:01,883: ERROR: main: 'ConfigurationManager' object has no attribute 'get_data_ingestion_config']
+Traceback (most recent call last):
+  File "D:\End-to-End-project\main.py", line 13, in <module>
+    data_ingestion.initiate_data_ingestion()
+  File "D:\End-to-End-project\src\datascience\pipeline\data_ingestion.py", line 14, in initiate_data_ingestion
+    data_ingestion_config=config.get_data_ingestion_config()
+                          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'ConfigurationManager' object has no attribute 'get_data_ingestion_config'
+[2026-12-17 15:26:50,196: INFO: utils: NumExpr defaulting to 8 threads.]
+[2026-12-17 15:26:50,615: INFO: main:  Stage Data Ingestion Stage started]
+[2026-12-17 15:26:50,618: INFO: common: YAML file:config\config.yaml loaded successfully]
+[2026-12-17 15:26:50,619: INFO: common: YAML file:params.yaml loaded successfully]
+[2026-12-17 15:26:50,621: INFO: common: YAML file:schema.yaml loaded successfully]
+[2026-12-17 15:26:50,622: INFO: common: created directory at:artifacts]
+[2026-12-17 15:26:50,622: ERROR: main: 'ConfigurationManager' object has no attribute 'get_data_ingestion_config']
+Traceback (most recent call last):
+  File "D:\End-to-End-project\main.py", line 13, in <module>
+    data_ingestion.initiate_data_ingestion()
+  File "D:\End-to-End-project\src\datascience\pipeline\data_ingestion.py", line 14, in initiate_data_ingestion
+    data_ingestion_config=config.get_data_ingestion_config()
+                          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'ConfigurationManager' object has no attribute 'get_data_ingestion_config'
+[2026-12-17 15:43:00,972: INFO: utils: NumExpr defaulting to 8 threads.]
+[2026-12-17 15:43:02,368: INFO: main:  Stage Data Ingestion Stage started]
+[2026-12-17 15:43:02,370: INFO: common: YAML file:config\config.yaml loaded successfully]
+[2026-12-17 15:43:02,373: INFO: common: YAML file:params.yaml loaded successfully]
+[2026-12-17 15:43:02,376: INFO: common: YAML file:schema.yaml loaded successfully]
+[2026-12-17 15:43:02,377: INFO: common: created directory at:artifacts]
+[2026-12-17 15:43:02,377: INFO: common: created directory at:artifacts/data_ingestion]
+[2026-12-17 15:43:02,379: INFO: data_ingestion: file already exists]
+[2026-12-17 15:43:02,431: INFO: data_ingestion: zip file extracted succseddfully into artifacts/data_ingestion]
+[2026-12-17 15:43:02,431: INFO: main: Stage Data Ingestion Stage completed]
+[2026-12-17 15:43:02,431: INFO: main: STAGE Data Validation Stage STARTED]
+[2026-12-17 15:43:02,433: INFO: common: YAML file:config\config.yaml loaded successfully]
+[2026-12-17 15:43:02,435: INFO: common: YAML file:params.yaml loaded successfully]
+[2026-12-17 15:43:02,437: INFO: common: YAML file:schema.yaml loaded successfully]
+[2026-12-17 15:43:02,438: INFO: common: created directory at:artifacts]
+[2026-12-17 15:43:02,438: INFO: common: created directory at:artifacts/data_validation]
+[2026-12-17 15:43:02,524: INFO: main: STAGE Data Validation Stage COMPLETED]
