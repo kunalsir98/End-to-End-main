@@ -504,3 +504,20 @@ AttributeError: 'ConfigurationManager' object has no attribute 'get_data_ingesti
 [2026-12-19 16:58:34,771: INFO: common: created directory at:artifacts/model_evaluation]
 [2026-12-19 16:58:42,081: INFO: common: json file saved at :artifacts\model_evaluation\metrics.json]
 [2026-12-19 16:59:15,318: INFO: main: StageMODEL EVALUATION STAGE Completed]
+[2026-12-19 17:26:52,920: INFO: utils: NumExpr defaulting to 8 threads.]
+[2026-12-19 17:27:05,320: INFO: _internal: [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://192.168.31.136:5000]
+[2026-12-19 17:27:05,321: INFO: _internal: [33mPress CTRL+C to quit[0m]
+[2026-12-19 17:27:05,326: INFO: _internal:  * Restarting with stat]
+[2026-12-19 17:27:07,357: INFO: utils: NumExpr defaulting to 8 threads.]
+[2026-12-19 17:27:10,191: WARNING: _internal:  * Debugger is active!]
+[2026-12-19 17:27:10,277: INFO: _internal:  * Debugger PIN: 939-066-069]
+[2026-12-19 17:28:31,388: INFO: _internal: 127.0.0.1 - - [19/Dec/2026 17:28:31] "GET / HTTP/1.1" 200 -]
+[2026-12-19 17:28:31,395: INFO: _internal: 127.0.0.1 - - [19/Dec/2026 17:28:31] "GET / HTTP/1.1" 200 -]
+[2026-12-19 17:28:31,451: INFO: _internal: 127.0.0.1 - - [19/Dec/2026 17:28:31] "GET / HTTP/1.1" 200 -]
+[2026-12-19 17:28:31,457: INFO: _internal: 127.0.0.1 - - [19/Dec/2026 17:28:31] "GET / HTTP/1.1" 200 -]
+[2026-12-19 17:29:10,647: INFO: _internal: 127.0.0.1 - - [19/Dec/2026 17:29:10] "GET / HTTP/1.1" 200 -]
+[2026-12-19 17:29:11,016: INFO: _internal: 127.0.0.1 - - [19/Dec/2026 17:29:11] "[33mGET /favicon.ico HTTP/1.1[0m" 404 -]
+[2026-12-19 17:29:18,097: INFO: _internal: 127.0.0.1 - - [19/Dec/2026 17:29:18] "POST /api/predict HTTP/1.1" 200 -]

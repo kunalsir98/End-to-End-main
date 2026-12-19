@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Red wine quality predictor</title>
+  <style>
+    :root {
+      --paper: #f5f3f6;
+      --panel: #ffffff;
+      --ink: #231b27;
+      --muted: #6a606f;
+      --line: #d9d3dc;
+      --wine: #7a2442;
+      --wine-soft: #ead9df;
+      --radius: 6px;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --paper: #17121a;
+        --panel: #211a25;
+        --ink: #f1ecf3;
+        --muted: #a79eac;
+        --line: #3a3140;
+        --wine: #d16a8c;
+        --wine-soft: #3a2230;
+      }
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      background: var(--paper);
+      color: var(--ink);
+      font: 16px/1.5 system-ui, -apple-system, "Segoe UI", sans-serif;
+    }
+    main {
+      max-width: 980px;
+      margin: 0 auto;
+      padding: 40px 20px 64px;
+    }
+    h1 {
+      font-family: "Iowan Old Style", Palatino, Georgia, serif;
+      font-weight: 600;
+      font-size: clamp(1.9rem, 4vw, 2.6rem);
+      line-height: 1.15;
+      margin: 0 0 8px;
+    }
+    .lede { color: var(--muted); max-width: 60ch; margin: 0 0 32px; }
+    .layout {
+      display: grid;
+      grid-template-columns: 1fr 300px;
+      gap: 32px;
+      align-items: start;
+    }
+    @media (max-width: 800px) { .layout { grid-template-columns: 1fr; } }
+
+    fieldset {
+      border: 1px solid var(--line);
+      border-radius: var(--radius);
+      background: var(--panel);
+      margin: 0 0 20px;
+      padding: 16px 18px 6px;
+    }
+    legend {
+      font-family: "Iowan Old Style", Palatino, Georgia, serif;
+      font-size: 1.05rem;
+      font-weight: 600;
+      padding: 0 8px;
+    }
+    .row {
+      display: grid;
+      grid-template-columns: 1fr 120px;
+      align-items: center;
+      gap: 12px;
+      margin-bottom: 12px;
+    }
+    label { font-size: 0.95rem; }
+    input {
+      width: 100%;
+      padding: 8px 10px;
+      font: inherit;
+      color: var(--ink);
+      background: var(--paper);
+      border: 1px solid var(--line);
+      border-radius: var(--radius);
+    }
+    input:focus-visible, button:focus-visible {
+      outline: 2px solid var(--wine);
+      outline-offset: 2px;
+    }
+    button {
+      font: inherit;
+      font-weight: 600;
+      padding: 11px 22px;
+      color: #fff;
+      background: var(--wine);
+      border: 0;
+      border-radius: var(--radius);
+      cursor: pointer;
+    }
+    button:disabled { opacity: 0.6; cursor: progress; }
+    @media (prefers-color-scheme: dark) { button { color: #17121a; } }
+
+    aside {
+      position: sticky;
+      top: 20px;
+      border: 1px solid var(--line);
+      border-radius: var(--radius);
+      background: var(--panel);
+      padding: 22px;
+    }
+    aside h2 { font-size: 1rem; margin: 0 0 14px; font-weight: 600; }
+    .empty { color: var(--muted); margin: 0; }
+    .score {
+      font-family: "Iowan Old Style", Palatino, Georgia, serif;
+      font-size: 4rem;
+      line-height: 1;
+      color: var(--wine);
+    }
+    .verdict { margin: 6px 0 18px; font-weight: 600; }
+    .scale {
+      position: relative;
+      height: 8px;
+      border-radius: 4px;
+      background: var(--wine-soft);
+    }
+    .marker {
+      position: absolute;
+      top: -5px;
+      width: 4px;
+      height: 18px;
+      margin-left: -2px;
+      border-radius: 2px;
+      background: var(--wine);
+      transition: left 0.3s ease;
+    }
+    .ticks {
+      display: flex;
+      justify-content: space-between;
+      margin-top: 10px;
+      font-size: 0.8rem;
+      color: var(--muted);
+    }
+    .note { margin: 16px 0 0; font-size: 0.85rem; color: var(--muted); }
+    .error { color: #b3261e; margin: 0; }
+    @media (prefers-color-scheme: dark) { .error { color: #ff8a80; } }
+    @media (prefers-reduced-motion: reduce) { .marker { transition: none; } }
+  </style>
+</head>
+<body>
+  <main>
+    <h1>Red wine quality predictor</h1>
+    <p class="lede">Enter a wine's lab measurements and the model estimates its quality score. The form starts with the average red wine from the training data.</p>
+
+    <div class="layout">
+      <form id="wine-form">
+        {% for group in groups %}
+        <fieldset>
+          <legend>{{ group.title }}</legend>
+          {% for f in group.fields %}
+          <div class="row">
+            <label for="{{ f.key }}">{{ f.label }}</label>
+            <input id="{{ f.key }}" name="{{ f.key }}" type="number" inputmode="decimal"
+                   step="{{ f.step }}" value="{{ f.value }}" required>
+          </div>
+          {% endfor %}
+        </fieldset>
+        {% endfor %}
+        <button type="submit" id="submit">Predict quality</button>
+      </form>
+
+      <aside aria-live="polite">
+        <h2>Predicted quality</h2>
+        <div id="result">
+          <p class="empty">Run a prediction to see the score here.</p>
+        </div>
+      </aside>
+    </div>
+  </main>
+
+  <script>
+    const form = document.getElementById("wine-form");
+    const result = document.getElementById("result");
+    const button = document.getElementById("submit");
+
+    form.addEventListener("submit", async (event) => {
+      event.preventDefault();
+      const payload = Object.fromEntries(new FormData(form).entries());
+      button.disabled = true;
+      button.textContent = "Predicting…";
+
+      try {
+        const response = await fetch("/api/predict", {
+          method: "POST",
+          headers: { "Content-Type": "application/json" },
+          body: JSON.stringify(payload),
+        });
+        const data = await response.json();
+        if (!response.ok) throw new Error(data.error || "Prediction failed.");
+        showScore(data.score, data.verdict);
+      } catch (err) {
+        result.innerHTML = "";
+        const p = document.createElement("p");
+        p.className = "error";
+        p.textContent = err.message;
+        result.appendChild(p);
+      } finally {
+        button.disabled = false;
+        button.textContent = "Predict quality";
+      }
+    });
+
+    function showScore(score, verdict) {
+      // Training scores run from 3 to 8, so the scale covers that range.
+      const position = Math.min(Math.max((score - 3) / 5, 0), 1) * 100;
+      result.innerHTML = `
+        <div class="score">${score.toFixed(1)}</div>
+        <p class="verdict">${verdict}</p>
+        <div class="scale"><div class="marker" style="left:${position}%"></div></div>
+        <div class="ticks"><span>3</span><span>4</span><span>5</span><span>6</span><span>7</span><span>8</span></div>
+        <p class="note">The model is a regression, so the score is a decimal. Round it for a whole-number rating.</p>`;
+    }
+  </script>
+</body>
+</html>
